@@ -1,7 +1,5 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gremio-tools/.github/main/profile/assets/gremio-logo-dark.svg">
-  <img src="https://raw.githubusercontent.com/gremio-tools/.github/main/profile/assets/gremio-logo.svg" alt="Gremio" height="64">
-</picture>
+<img src="https://raw.githubusercontent.com/gremio-tools/.github/main/profile/assets/gremio-logo.svg#gh-light-mode-only" alt="Gremio" height="64">
+<img src="https://raw.githubusercontent.com/gremio-tools/.github/main/profile/assets/gremio-logo-dark.svg#gh-dark-mode-only" alt="Gremio" height="64">
 
 ### Tools for the craft of software
 
