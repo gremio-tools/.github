@@ -17,6 +17,16 @@ body:
     validations:
       required: true
   - type: textarea
+    id: done-when
+    attributes:
+      label: Done when
+      description: How we'll know it works. A short list of things anyone can check.
+      placeholder: |
+        - [ ]
+        - [ ]
+    validations:
+      required: true
+  - type: textarea
     id: alternatives
     attributes:
       label: Alternatives you've considered

@@ -1,6 +1,8 @@
+Closes #
+
 ## What this changes
 
-<!-- One or two sentences. Link the issue it closes: "Closes #123". -->
+<!-- One or two sentences. Keep "Closes #123" above so the issue closes when this merges. -->
 
 ## Why
 
