@@ -5,20 +5,21 @@
 
 Open source, AI-native, and built for people who still care how it's made.
 
-*Gremio* is Spanish for guild: the association of craftspeople that set the standards of a trade and vouched for the quality of its work. This is a guild for teams that build software with AI. The company itself is defined as code, and each tool does one job from that shared definition.
+Agents can write the code now. Gremio is for teams who still decide what it should be.
+
+*Gremio* is Spanish for guild: the association of craftspeople that set the standards of a trade and vouched for the quality of its work. Gremio is what a company installs. Each business or vertical gets its own organization, with its people, its projects and its rules, and every person works with their own agents.
 
 ## The tools
 
-Every tool is named after a hand tool.
+Each tool does one kind of work, with an interface built only for that work, and takes its name from the hand tool that does the same job.
 
 | Tool | Named after | What it's for | Status |
 | --- | --- | --- | --- |
-| **Gremio** | The guild | Run the organization, its projects and the development lifecycle. Home of the Brain. | Available |
-| **Gubia** | The gouge, a chisel for carving | Build tasks that are already defined. | Available |
-| **Gramil** | The marking gauge, which scribes the line before the cut | Discover features and shape product changes before they become tasks. | Planned |
-| **Galga** | The gauge, which checks a piece against its tolerance | Operate and manage infrastructure. | Planned |
+| **Gramil** | The marking gauge, which scribes the line before the cut | Mark what to build: discover features and shape product changes before they become work. | Planned |
+| **Gubia** | The gouge, a chisel for carving | Carve it with your apprentice: build the code with your agents, and decide its shape. | Available |
+| **Galga** | The gauge, which checks a piece against its tolerance | Measure what runs: operate and watch your infrastructure. | Planned |
 
-One person can use several tools, depending on their permissions.
+People reach for the tools their work needs. One person can hold several.
 
 ## Find us
 
