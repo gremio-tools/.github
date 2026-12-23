@@ -15,9 +15,9 @@ Each tool does one kind of work, with an interface built only for that work, and
 
 | Tool | Named after | What it's for | Status |
 | --- | --- | --- | --- |
-| **Gramil** | The marking gauge, which scribes the line before the cut | Mark what to build: discover features and shape product changes before they become work. | Planned |
+| **Gramil** | The marking gauge, which scribes the line before the cut | Mark what to build: discover features and shape product changes before they become work. | Available |
 | **Gubia** | The gouge, a chisel for carving | Carve it with your apprentice: build the code with your agents, and decide its shape. | Available |
-| **Galga** | The gauge, which checks a piece against its tolerance | Measure what runs: operate and watch your infrastructure. | Planned |
+| **Galga** | The gauge, which checks a piece against its tolerance | Measure what runs: operate and watch your infrastructure. | Available |
 
 People reach for the tools their work needs. One person can hold several.
 
