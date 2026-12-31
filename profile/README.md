@@ -1,26 +1,25 @@
 <img src="https://raw.githubusercontent.com/gremio-tools/.github/main/profile/assets/gremio-logo.svg#gh-light-mode-only" alt="Gremio" height="64">
 <img src="https://raw.githubusercontent.com/gremio-tools/.github/main/profile/assets/gremio-logo-dark.svg#gh-dark-mode-only" alt="Gremio" height="64">
 
-### Tools for the craft of software
+### Precision tools for working with AI
 
-Open source, AI-native, and built for people who still care how it's made.
+Automate processes and keep your people in charge.
 
-Agents can write the code now. Gremio is for teams who still decide what it should be.
+**Gremio is coming soon.** Follow this page to find out when.
 
-*Gremio* is Spanish for guild: the association of craftspeople that set the standards of a trade and vouched for the quality of its work. Gremio is what a company installs. Each business or vertical gets its own organization, with its people, its projects and its rules, and every person works with their own agents.
+*Gremio* is Spanish for guild, the association of craftspeople that set the standards of a trade and vouched for the quality of its work. In this one, agents are the apprentices. They mark, carve and inspect, and you vouch for the result.
 
 ## The tools
 
-Each tool does one kind of work, with an interface built only for that work, and takes its name from the hand tool that does the same job.
+Each kind of work has its tool. They all share one workshop. People use the ones they need.
 
-| Tool | Named after | What it's for | Status |
-| --- | --- | --- | --- |
-| **Gramil** | The marking gauge, which scribes the line before the cut | Mark what to build: discover features and shape product changes before they become work. | Available |
-| **Gubia** | The gouge, a chisel for carving | Carve it with your apprentice: build the code with your agents, and decide its shape. | Available |
-| **Galga** | The gauge, which checks a piece against its tolerance | Measure what runs: operate and watch your infrastructure. | Available |
-
-People reach for the tools their work needs. One person can hold several.
+| Tool | Named after | What it's for |
+| --- | --- | --- |
+| **Gramil** | The marking gauge, which scribes the line before the cut | Decide what you want to achieve before anything starts, and say how it should turn out. |
+| **Gubia** | The gouge, which carves to the line | Your agents do the work. You look, you correct it, and you say when it's right. |
+| **Galga** | The gauge, which checks the piece against its tolerance | See how the work is doing, measure the result and know where to step in. |
+| **Obrador** | The workshop where the guild works | Bring together your people, their agents and your rules. |
 
 ## Find us
 
-- Website: [gremio.tools](https://gremio.tools)
+[gremio.tools](https://gremio.tools)
