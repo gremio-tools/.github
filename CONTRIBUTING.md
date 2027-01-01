@@ -1,6 +1,6 @@
 # Contributing to Gremio
 
-Thanks for wanting to help. Gremio is a guild of tools for the craft of software, and every repository in this organization follows the same few rules.
+Thanks for wanting to help. Gremio is a guild of precision tools for working with AI, and every repository in this organization follows the same few rules.
 
 ## Before you start
 
